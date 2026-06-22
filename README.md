@@ -49,10 +49,20 @@ Built with **Tauri + Rust**. Zero telemetry by design ... everything stays on yo
 
 · · ·
 
-### Also open-sourced
-- **ClipForge** ... a clean yt-dlp GUI to archive your own video, audio and subtitles.
-- **SubtitleForge** ... craft and edit subtitles your way.
-- **Logitech Option Fix (Windows 11)** ... a fix shipped where the vendor didn't.
+## More open-source projects
+
+**AI & media**
+- **[ClipForge](https://github.com/Michel-IT/ClipForge)** ... clean yt-dlp GUI to archive your own video, audio and subtitles.
+- **[SubtitleForge](https://github.com/Michel-IT/SubtitleForge)** ... craft and edit subtitles your way.
+- **[BotIA CoinbaseApi](https://github.com/Michel-IT/BotIA_CoinBaseApi)** ... experimental crypto trading bot (early draft, ideas welcome).
+
+**Utilities & fixes**
+- **[Logitech Option Fix ... Windows 11](https://github.com/Michel-IT/Logitech_Option_Fix_Windows11)** ... a fix shipped where the vendor didn't.
+- **[hosts-tracker-manual-block](https://github.com/Michel-IT/hosts-tracker-manual-block)** ... block known tracker domains via the hosts file. Privacy by subtraction.
+- **[iMac Keyboard Layouts](https://github.com/Michel-IT/iMac_Keyboard_Layouts)** ... numpad comma to dot, the tiny fix that annoys everyone.
+
+**Scripting & automation**
+- **[BatScript](https://github.com/Michel-IT/BatScript)** (Windows) and **[BashScript](https://github.com/Michel-IT/BashScript)** (Linux) ... reusable script archives.
 
 · · ·
 
