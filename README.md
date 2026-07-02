@@ -66,6 +66,14 @@ Built with **Tauri + Rust**. Zero telemetry by design ... everything stays on yo
 
 · · ·
 
+### Contributing to open source
+
+Beyond my own projects, I contribute upstream where it helps:
+
+- **[Hermes Agent](https://github.com/NousResearch/hermes-agent)** (Nous Research) ... designed **Aurora**, a dark frosted-glass dashboard theme, and reported dashboard typography/readability issues.
+
+· · ·
+
 <div align="center">
 <em>If a tool helps you, a star helps others find it. I read every issue.</em><br><br>
 <strong>KuramaLab</strong> ... privacy-first, open-source. Made in Italy.
