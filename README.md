@@ -4,8 +4,8 @@
 
 ### From 28.8k modems to fiber ... three decades on the wire, still building.
 
-Self-taught across **electronics, hardware, software and AI**.
-I ship **privacy-first, open-source** tools that run on *your* machine ... no cloud, no tracking, no nonsense.
+Self-taught across **electronics, hardware, software and agentic AI**.
+I build **AI agents and privacy-first, open-source** tools that run on *your* machine ... no cloud, no tracking, no nonsense.
 
 </div>
 
@@ -13,7 +13,7 @@ I ship **privacy-first, open-source** tools that run on *your* machine ... no cl
 
 ### What I do
 - **Native desktop software** ... Rust + Tauri. Tiny real binaries, not yet another Electron tab.
-- **AI tools & products** ... I use them every day and build what's missing.
+- **Agentic AI** ... AI agents, assistants and tooling ... I use them every day and build what's missing.
 - **Electronics & hardware** ... lifelong tinkerer, from the soldering iron to firmware.
 - **Automation & fixes** ... reverse the problem, ship the fix (yes, even when the vendor won't).
 - **Privacy by design** ... the safest data is the data never collected.
